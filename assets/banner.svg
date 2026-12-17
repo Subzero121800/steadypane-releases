@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">Glassboard</title>
+  <desc id="d">Your work apps, side by side, in one window.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#111a2e"/>
+      <stop offset="1" stop-color="#1b2140"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#4f8cff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#4f8cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#glow)"/>
+
+  <!-- title block -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="80" y="170" font-size="64" font-weight="700" fill="#ffffff">Glassboard</text>
+    <rect x="82" y="192" width="120" height="6" rx="3" fill="url(#accent)"/>
+    <text x="80" y="246" font-size="26" fill="#c8d3ea">Your work apps, side by side, in one window.</text>
+    <text x="80" y="284" font-size="20" fill="#8e9bb8">Split layouts · grids up to 8×8 · wiki &amp; notes · optional AI chat</text>
+    <text x="80" y="340" font-size="18" fill="#6f7ea0">Windows · macOS · no telemetry</text>
+  </g>
+
+  <!-- stylized app window with a 2+1 layout -->
+  <g transform="translate(720,70)" filter="url(#shadow)">
+    <rect width="480" height="290" rx="14" fill="#0f1629" stroke="#2a3557"/>
+    <!-- toolbar -->
+    <rect x="0" y="0" width="480" height="34" rx="14" fill="#151e36"/>
+    <rect x="0" y="20" width="480" height="14" fill="#151e36"/>
+    <circle cx="20" cy="17" r="5" fill="#ff5f57"/>
+    <circle cx="36" cy="17" r="5" fill="#febc2e"/>
+    <circle cx="52" cy="17" r="5" fill="#28c840"/>
+    <rect x="80" y="11" width="150" height="12" rx="6" fill="#222c4a"/>
+    <rect x="392" y="11" width="70" height="12" rx="6" fill="url(#accent)" opacity="0.85"/>
+
+    <!-- pane 1 (focused) -->
+    <g transform="translate(12,46)">
+      <rect width="222" height="112" rx="8" fill="#141d33" stroke="#4f8cff" stroke-width="2"/>
+      <rect x="10" y="10" width="70" height="8" rx="4" fill="#4f8cff"/>
+      <rect x="10" y="30" width="200" height="8" rx="4" fill="#26314f"/>
+      <rect x="10" y="46" width="170" height="8" rx="4" fill="#26314f"/>
+      <rect x="10" y="62" width="186" height="8" rx="4" fill="#26314f"/>
+      <rect x="10" y="78" width="120" height="8" rx="4" fill="#26314f"/>
+    </g>
+    <!-- pane 2 -->
+    <g transform="translate(246,46)">
+      <rect width="222" height="112" rx="8" fill="#141d33" stroke="#2a3557"/>
+      <rect x="10" y="10" width="54" height="8" rx="4" fill="#8b5cf6"/>
+      <rect x="10" y="30" width="60" height="60" rx="8" fill="#1f2944"/>
+      <rect x="80" y="34" width="126" height="8" rx="4" fill="#26314f"/>
+      <rect x="80" y="50" width="100" height="8" rx="4" fill="#26314f"/>
+      <rect x="80" y="66" width="116" height="8" rx="4" fill="#26314f"/>
+    </g>
+    <!-- pane 3 (full width) -->
+    <g transform="translate(12,170)">
+      <rect width="456" height="108" rx="8" fill="#141d33" stroke="#2a3557"/>
+      <rect x="10" y="10" width="64" height="8" rx="4" fill="#28c8a0"/>
+      <rect x="10" y="30" width="96" height="66" rx="6" fill="#1f2944"/>
+      <rect x="118" y="30" width="96" height="66" rx="6" fill="#1f2944"/>
+      <rect x="226" y="30" width="96" height="66" rx="6" fill="#1f2944"/>
+      <rect x="334" y="30" width="110" height="66" rx="6" fill="#1f2944"/>
+    </g>
+  </g>
+</svg>
