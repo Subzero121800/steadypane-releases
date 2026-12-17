@@ -1,8 +1,8 @@
-# Glassboard End-User License Agreement
+# Steadypane End-User License Agreement
 
 Version 1.0, effective December 17, 2026
 
-This End-User License Agreement (the "Agreement") is between you and **ResilientMind AI LLC** ("we", "us"). It covers the Glassboard application for Windows and macOS, including its installers, documentation and updates we provide (the "Software"). By downloading, installing or using the Software, you agree to this Agreement. If you do not agree, do not download, install or use the Software.
+This End-User License Agreement (the "Agreement") is between you and **ResilientMind AI LLC** ("we", "us"). It covers the Steadypane application for Windows and macOS, including its installers, documentation and updates we provide (the "Software"). By downloading, installing or using the Software, you agree to this Agreement. If you do not agree, do not download, install or use the Software.
 
 ## 1. License
 
@@ -20,7 +20,7 @@ You may not:
 
 ## 3. Ownership
 
-The Software is licensed, not sold. We and our licensors keep all rights, title and interest in the Software, including all intellectual property rights. "Glassboard" and its logo are our marks. No rights are granted except those stated in this Agreement.
+The Software is licensed, not sold. We and our licensors keep all rights, title and interest in the Software, including all intellectual property rights. "Steadypane" and its logo are our marks. No rights are granted except those stated in this Agreement.
 
 ## 4. Third-party components
 
@@ -28,7 +28,7 @@ The Software includes third-party components licensed under their own terms, lis
 
 ## 5. Websites and services you use with the Software
 
-Glassboard displays websites and services that you choose to add, such as your email, chat or project tools. Those websites and services are provided by their owners under their own terms, and you are responsible for following them. We are not responsible for third-party websites or services, their availability, or their content.
+Steadypane displays websites and services that you choose to add, such as your email, chat or project tools. Those websites and services are provided by their owners under their own terms, and you are responsible for following them. We are not responsible for third-party websites or services, their availability, or their content.
 
 If you choose to configure a chat endpoint (for example a local model server or an AI provider's API), the questions, screenshots or page text you choose to send are delivered to that endpoint under its provider's terms. You are responsible for that choice and for any account or API key you use.
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
-  <title id="t">Glassboard</title>
+  <title id="t">Steadypane</title>
   <desc id="d">Your work apps, side by side, in one window.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -25,7 +25,7 @@
 
   <!-- title block -->
   <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <text x="80" y="170" font-size="64" font-weight="700" fill="#ffffff">Glassboard</text>
+    <text x="80" y="170" font-size="64" font-weight="700" fill="#ffffff">Steadypane</text>
     <rect x="82" y="192" width="120" height="6" rx="3" fill="url(#accent)"/>
     <text x="80" y="246" font-size="26" fill="#c8d3ea">Your work apps, side by side, in one window.</text>
     <text x="80" y="284" font-size="20" fill="#8e9bb8">Split layouts · grids up to 8×8 · wiki &amp; notes · optional AI chat</text>
